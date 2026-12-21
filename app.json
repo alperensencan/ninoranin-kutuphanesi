@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Ninora'nın Kütüphanesi",
+    "slug": "ninoranin-kutuphanesi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF4F7"
+    },
+    "android": {
+      "package": "com.ninora.kutuphanesi",
+      "adaptiveIcon": {
+        "backgroundColor": "#F7DCE6"
+      }
+    }
+  }
+}
